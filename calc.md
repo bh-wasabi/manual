@@ -1677,6 +1677,14 @@ calc.mapArray([{_id:1,_name:'hola'}], {id:'_id',nombre:'_name'})
 #### taxTablePyramidal (tabla, importe, importe2)
 - hace un calculo piramidal (inverso) para buscar cual es el valor que corresponde.
 
+#### periodTable (tipoPeriodo, ejercicio, periodo, campo)
+- los tipos de Periodos estan definidos en el `code`.
+- el ejercicio es tipo texto y el periodo numerico
+- campo: `desde` o `hasta`.
+
+- por ejemplo `calc.periodTable('quincenal','2026',1,'desde')` devuelve `2026-01-01`
+- por ejemplo `calc.periodTable('quincenal','2026',1,'hasta')` devuelve `2026-01-15`
+
 #### text (valor)
 - forza el resultado como texto.
 
